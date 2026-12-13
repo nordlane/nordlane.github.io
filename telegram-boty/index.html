@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>try{if(localStorage.getItem("nl-theme")==="gold")document.documentElement.dataset.theme="gold"}catch(e){}</script>
+<title>Разработка Telegram-ботов для бизнеса — Nordlane</title>
+<meta name="description" content="Telegram-боты для записи клиентов, приёма заказов, уведомлений, рассылок и платных подписок. Панель для владельца, интеграции с сайтом и таблицами.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://nordlane.github.io/telegram-boty/">
+<meta name="theme-color" content="#0A1C3A">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Nordlane">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:url" content="https://nordlane.github.io/telegram-boty/">
+<meta property="og:title" content="Разработка Telegram-ботов для бизнеса — Nordlane">
+<meta property="og:description" content="Telegram-боты для записи клиентов, приёма заказов, уведомлений, рассылок и платных подписок. Панель для владельца, интеграции с сайтом и таблицами.">
+<meta property="og:image" content="https://nordlane.github.io/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Service","@id":"https://nordlane.github.io/telegram-boty/#service","name":"Telegram-боты для бизнеса","description":"Telegram-боты для записи клиентов, приёма заказов, уведомлений, рассылок и платных подписок. Панель для владельца, интеграции с сайтом и таблицами.","url":"https://nordlane.github.io/telegram-boty/","serviceType":"Telegram-боты","provider":{"@id":"https://nordlane.github.io/#studio"},"areaServed":[{"@type":"Country","name":"Армения"},{"@type":"Country","name":"Россия"}],"availableChannel":{"@type":"ServiceChannel","serviceUrl":"https://nordlane.github.io/telegram-boty/"}},{"@type":"ProfessionalService","@id":"https://nordlane.github.io/#studio","name":"Nordlane","url":"https://nordlane.github.io/","logo":"https://nordlane.github.io/icon-512.png","image":"https://nordlane.github.io/og.png","telephone":"+37499122030","sameAs":["https://t.me/nordlanee"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Nordlane","item":"https://nordlane.github.io/"},{"@type":"ListItem","position":2,"name":"Telegram-боты","item":"https://nordlane.github.io/telegram-boty/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Сколько времени делается бот?","acceptedAnswer":{"@type":"Answer","text":"Простой бот для заявок — несколько дней, бот с каталогом, оплатой или подписками — от одной-двух недель."}},{"@type":"Question","name":"Нужен ли сервер?","acceptedAnswer":{"@type":"Answer","text":"Бот должен где-то работать круглосуточно. Подберу недорогой хостинг и настрою его, доступы будут у вас."}},{"@type":"Question","name":"Можно ли добавить функции потом?","acceptedAnswer":{"@type":"Answer","text":"Да. Код пишется так, чтобы бот можно было развивать: новые команды, рассылки, интеграции."}},{"@type":"Question","name":"Бот или сайт — что лучше?","acceptedAnswer":{"@type":"Answer","text":"Часто лучше вместе: сайт приводит людей из поиска, а бот удобно принимает заявки и напоминает о себе. Подскажу, что нужно в вашем случае."}}]}]}</script>
+<style>:root{--ivory:#F9FBE7;--pine:#144429;--pine-3:#0f3720;--navy:#0A1C3A;--navy-2:#11284d;--mint:#9fd0ae;--muted:#b9c2d3;--muted-g:#c4d8c9;--rule:rgba(249,251,231,.14);--serif:'Fraunces',Georgia,serif;--sans:'Instrument Sans',system-ui,-apple-system,'Segoe UI',sans-serif;--on:#0A1C3A}[data-theme=gold]{--ivory:#F3EAD3;--pine:#16130d;--pine-3:#0d0b07;--navy:#08080a;--navy-2:#141310;--mint:#D4AF37;--muted:#b3ab97;--muted-g:#bcae8c;--rule:rgba(212,175,55,.18);--on:#0b0a08}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--navy);color:var(--ivory);font:17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}a{color:inherit}.wrap{max-width:1120px;margin:0 auto;padding:0 24px}.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--navy) 90%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--rule)}.top .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:600 22px var(--serif)}.brand svg{width:30px;height:30px}.top nav{display:flex;gap:22px;align-items:center;font-size:15px}.top nav a{text-decoration:none;color:var(--muted)}.top nav a:hover{color:var(--ivory)}.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;font:500 16px var(--sans);text-decoration:none;border:1.5px solid transparent;transition:transform .2s,background .2s}.btn:hover{transform:translateY(-2px)}.btn svg{width:20px;height:20px}.btn-light{background:var(--ivory);color:var(--on)}.btn-light:hover{background:var(--mint)}.btn-ghost{border-color:var(--rule);color:var(--ivory)}.btn-ghost:hover{border-color:var(--mint)}.top .btn{min-height:40px;padding:0 18px;font-size:15px;background:var(--pine);border-color:var(--rule);color:var(--ivory)}.crumbs{font-size:14px;color:var(--muted);padding-top:34px}.crumbs a{text-decoration:none}.crumbs a:hover{color:var(--ivory)}.hero{padding:30px 0 70px}h1{font:500 clamp(38px,6vw,68px)/1.04 var(--serif);letter-spacing:-.01em;margin:18px 0 22px;max-width:16ch}em{font-style:italic;color:var(--mint)}.lead{font-size:clamp(18px,2vw,21px);color:var(--muted);max-width:62ch;margin:0 0 32px}.cta{display:flex;flex-wrap:wrap;gap:12px}.band{padding:80px 0;border-top:1px solid var(--rule)}.band.green{background:linear-gradient(180deg,var(--pine),var(--pine-3))}.band.green .card p,.band.green .muted{color:var(--muted-g)}h2{font:500 clamp(30px,4vw,44px)/1.1 var(--serif);margin:0 0 34px}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}.grid:has(> :nth-child(4):last-child){grid-template-columns:repeat(2,1fr)}@media(max-width:700px){.grid:has(> :nth-child(4):last-child){grid-template-columns:1fr}}.card{border:1px solid var(--rule);border-radius:18px;padding:24px 24px 22px;background:color-mix(in srgb,var(--ivory) 3%,transparent)}.card h3{font:600 19px/1.3 var(--sans);margin:0 0 8px}.card p{margin:0;color:var(--muted);font-size:16px}.card b{display:block;width:30px;height:2px;background:var(--mint);margin-bottom:18px}.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;counter-reset:s}.steps div{border-top:2px solid var(--mint);padding-top:16px}.steps div::before{counter-increment:s;content:"0" counter(s);font:500 14px var(--sans);color:var(--mint)}.steps h3{font:600 19px var(--sans);margin:6px 0 6px}.steps p{margin:0;color:var(--muted-g);font-size:16px}details{border-bottom:1px solid var(--rule);padding:20px 0}summary{cursor:pointer;font:500 20px var(--serif);list-style:none;display:flex;justify-content:space-between;gap:20px}summary::after{content:"+";color:var(--mint);font:400 26px/1 var(--sans)}details[open] summary::after{content:"–"}details p{color:var(--muted);margin:12px 0 0;max-width:70ch}.faq{max-width:860px}.more{display:flex;flex-wrap:wrap;gap:10px}.more a{text-decoration:none;border:1px solid var(--rule);border-radius:999px;padding:10px 18px;font-size:15px}.more a:hover{border-color:var(--mint);color:var(--mint)}.final{padding:90px 0;text-align:left}.final .wrap{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center}.final .cta{flex-direction:column;max-width:380px;justify-self:end;width:100%}.final p{color:var(--muted);margin:0}footer{border-top:1px solid var(--rule);font-size:14px;color:var(--muted)}footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:26px;padding-bottom:30px}footer .brand{font-size:20px;color:var(--ivory)}@media(max-width:800px){.top nav a:not(.btn){display:none}.final .wrap{grid-template-columns:1fr}.final .cta{justify-self:start}}</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/"><svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="18" fill="#144429"/><rect x="20" y="20" width="11" height="60" fill="#F9FBE7"/><rect x="69" y="20" width="11" height="60" fill="#F9FBE7"/><path d="M31 20h11l27 60H58z" fill="#F9FBE7"/></svg>Nordlane</a>
+    <nav>
+      <a href="/#services">Все услуги</a>
+      <a href="/#process">Как работаем</a>
+      <a class="btn" href="#contact">Написать</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="wrap crumbs"><a href="/">Nordlane</a> / <span>Telegram-боты</span></div>
+<section class="hero">
+  <div class="wrap">
+    <h1>Telegram-боты <em>для бизнеса</em></h1>
+    <p class="lead">Бот работает круглосуточно: записывает клиентов, принимает заказы, напоминает о визите и присылает вам заявки. Делаю под вашу задачу, а не из конструктора.</p>
+    <div class="cta">
+      <a class="btn btn-light" href="https://wa.me/37499122030?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9D%D1%83%D0%B6%D0%B5%D0%BD%20Telegram-%D0%B1%D0%BE%D1%82." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm-3.3 6.2c-.2 0-.5 0-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 2.2.9 2.6.7 3.1.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.3-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1-.4-2-1.2-.7-.7-1.2-1.5-1.3-1.7-.1-.3 0-.4.1-.5l.4-.4.2-.4v-.4l-.8-1.9c-.2-.5-.4-.4-.5-.4z"/></svg>Обсудить в WhatsApp</a>
+      <a class="btn btn-ghost" href="https://t.me/nordlanee" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.5 3.5 2.8 10.7c-1 .4-1 1.6 0 1.9l4.7 1.5 1.8 5.6c.2.7 1.1.9 1.6.4l2.6-2.4 4.8 3.5c.6.4 1.4.1 1.6-.6L23 4.8c.2-.9-.7-1.6-1.5-1.3z"/></svg>Написать в Telegram</a>
+    </div>
+  </div>
+</section>
+
+<section class="band green">
+  <div class="wrap">
+    <h2>Что умеют боты</h2>
+    <div class="grid">
+      <div class="card"><b></b><h3>Запись клиентов</h3><p>Выбор услуги, мастера и времени прямо в Telegram. Напоминания клиенту и уведомление вам.</p></div>
+      <div class="card"><b></b><h3>Приём заказов</h3><p>Каталог с фото и ценами, корзина, адрес доставки. Заказ сразу приходит вам в чат.</p></div>
+      <div class="card"><b></b><h3>Рассылки</h3><p>Сообщения клиентам об акциях и новинках — с сегментами, чтобы не спамить всех подряд.</p></div>
+      <div class="card"><b></b><h3>Платные подписки</h3><p>Доступ к закрытому каналу или функциям по подписке, пробный период, автопродление.</p></div>
+      <div class="card"><b></b><h3>Сигналы и мониторинг</h3><p>Бот следит за данными в реальном времени — цены, остатки, биржи — и присылает уведомления по фильтрам.</p></div>
+      <div class="card"><b></b><h3>Панель владельца</h3><p>Статистика, список клиентов и заявок, управление рассылками прямо в боте или в веб-панели.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>Интеграции</h2>
+    <div class="grid">
+      <div class="card"><b></b><h3>Сайт</h3><p>Заявки с сайта приходят в бот, а бот отдаёт ссылку на сайт с каталогом.</p></div>
+      <div class="card"><b></b><h3>Таблицы</h3><p>Заказы и клиенты автоматически записываются в Google Таблицы.</p></div>
+      <div class="card"><b></b><h3>CRM и сервисы записи</h3><p>Связка с вашей CRM или сервисом записи по API.</p></div>
+      <div class="card"><b></b><h3>Оплата</h3><p>Приём оплаты через доступные платёжные системы.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band green">
+  <div class="wrap">
+    <h2>Как работаем</h2>
+    <div class="steps">
+      <div><h3>Задача</h3><p>Переписываемся или созваниваемся: что нужно, для кого, к какому сроку. Цену называю до начала работ.</p></div>
+      <div><h3>Макет</h3><p>Показываю дизайн или рабочее демо — ещё до основной оплаты.</p></div>
+      <div><h3>Правки</h3><p>Дорабатываем тексты, цвета и детали, пока не станет «то самое».</p></div>
+      <div><h3>Запуск</h3><p>Публикую, подключаю домен и всё нужное. Исходники и доступы — ваши.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>Частые вопросы</h2>
+    <div class="faq">
+      <details><summary>Сколько времени делается бот?</summary><p>Простой бот для заявок — несколько дней, бот с каталогом, оплатой или подписками — от одной-двух недель.</p></details>
+      <details><summary>Нужен ли сервер?</summary><p>Бот должен где-то работать круглосуточно. Подберу недорогой хостинг и настрою его, доступы будут у вас.</p></details>
+      <details><summary>Можно ли добавить функции потом?</summary><p>Да. Код пишется так, чтобы бот можно было развивать: новые команды, рассылки, интеграции.</p></details>
+      <details><summary>Бот или сайт — что лучше?</summary><p>Часто лучше вместе: сайт приводит людей из поиска, а бот удобно принимает заявки и напоминает о себе. Подскажу, что нужно в вашем случае.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="band green">
+  <div class="wrap">
+    <h2>Другие услуги</h2>
+    <nav class="more" aria-label="Другие услуги">
+      <a href="/sozdanie-saytov/">Сайты и лендинги</a>
+      <a href="/internet-magazin/">Магазины и каталоги</a>
+      <a href="/logotip-i-firmennyy-stil/">Логотип и стиль</a>
+      <a href="/sayt-dlya-barbershopa-i-salona/">Сайт для барбершопа и салона</a>
+      <a href="/sozdanie-saytov-erevan/">Сайты в Ереване</a>
+      <a href="/#services">Все услуги Nordlane →</a>
+    </nav>
+  </div>
+</section>
+
+<section class="band final" id="contact">
+  <div class="wrap">
+    <div>
+      <h2 style="margin-bottom:14px">Расскажите о задаче — <em>предложу решение</em></h2>
+      <p>Пара предложений о том, что нужно, — этого достаточно, чтобы начать. Отвечаю в течение дня.</p>
+    </div>
+    <div class="cta">
+      <a class="btn btn-light" href="https://wa.me/37499122030?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9D%D1%83%D0%B6%D0%B5%D0%BD%20Telegram-%D0%B1%D0%BE%D1%82." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm-3.3 6.2c-.2 0-.5 0-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 2.2.9 2.6.7 3.1.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.3-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1-.4-2-1.2-.7-.7-1.2-1.5-1.3-1.7-.1-.3 0-.4.1-.5l.4-.4.2-.4v-.4l-.8-1.9c-.2-.5-.4-.4-.5-.4z"/></svg>Написать в WhatsApp</a>
+      <a class="btn btn-ghost" href="https://t.me/nordlanee" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.5 3.5 2.8 10.7c-1 .4-1 1.6 0 1.9l4.7 1.5 1.8 5.6c.2.7 1.1.9 1.6.4l2.6-2.4 4.8 3.5c.6.4 1.4.1 1.6-.6L23 4.8c.2-.9-.7-1.6-1.5-1.3z"/></svg>Написать в Telegram</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="/" style="text-decoration:none">Nordlane</a>
+    <span>© 2026 Nordlane. Все права защищены.</span>
+  </div>
+</footer>
+</body>
+</html>
