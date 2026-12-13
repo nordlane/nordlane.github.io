@@ -1,0 +1,6 @@
+# Nordlane — разрешаем индексировать весь сайт
+User-agent: *
+Allow: /
+Disallow: /404.html
+
+Sitemap: https://nordlane.github.io/sitemap.xml
