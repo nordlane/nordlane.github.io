@@ -61,10 +61,10 @@
         "@type": "OfferCatalog",
         "name": "Услуги Nordlane",
         "itemListElement": [
-          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Сайты и лендинги", "description": "Продающие одностраничники, сайты-визитки, многостраничные сайты компаний с адаптивом, формами заявок и онлайн-записью."}},
-          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Интернет-магазины и каталоги", "description": "Каталог с фильтрами и подбором товара, корзина, заказ в WhatsApp / Telegram или с оплатой."}},
-          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Telegram-боты", "description": "Боты для записи, заказов, уведомлений, рассылок и платных подписок с панелью для владельца."}},
-          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Логотип и фирменный стиль", "description": "Логотип, палитра, шрифты и оформление соцсетей."}},
+          {"@type": "Offer", "url": "https://nordlane.github.io/sozdanie-saytov/", "itemOffered": {"@type": "Service", "name": "Сайты и лендинги", "description": "Продающие одностраничники, сайты-визитки, многостраничные сайты компаний с адаптивом, формами заявок и онлайн-записью."}},
+          {"@type": "Offer", "url": "https://nordlane.github.io/internet-magazin/", "itemOffered": {"@type": "Service", "name": "Интернет-магазины и каталоги", "description": "Каталог с фильтрами и подбором товара, корзина, заказ в WhatsApp / Telegram или с оплатой."}},
+          {"@type": "Offer", "url": "https://nordlane.github.io/telegram-boty/", "itemOffered": {"@type": "Service", "name": "Telegram-боты", "description": "Боты для записи, заказов, уведомлений, рассылок и платных подписок с панелью для владельца."}},
+          {"@type": "Offer", "url": "https://nordlane.github.io/logotip-i-firmennyy-stil/", "itemOffered": {"@type": "Service", "name": "Логотип и фирменный стиль", "description": "Логотип, палитра, шрифты и оформление соцсетей."}},
           {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Дизайн для печати", "description": "Визитки, листовки, сертификаты, меню и баннеры с QR, файлы под типографию."}},
           {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Автоматизация и интеграции", "description": "Связка сайта, бота, таблиц и мессенджеров по API, заявки в Telegram."}},
           {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Подборщики, калькуляторы и квизы", "description": "Подбор товара по параметрам, расчёт стоимости, квизы для сбора заявок."}},
@@ -148,6 +148,15 @@ html.theme-anim body,html.theme-anim .band,html.theme-anim .top,html.theme-anim 
 .theme-btn:hover{border-color:var(--mint);transform:rotate(25deg)}
 .theme-btn i{width:18px;height:18px;border-radius:50%;background:conic-gradient(#144429 0 50%,#D4AF37 0 100%);box-shadow:0 0 0 2px var(--navy),0 0 0 3.5px var(--mint);transition:transform .6s var(--ease)}
 [data-theme=gold] .theme-btn i{transform:rotate(180deg)}
+
+/* ссылки на страницы услуг */
+.svc-link{text-decoration:none;color:inherit;background:linear-gradient(currentColor,currentColor) 0 100%/0 1.5px no-repeat;transition:background-size .35s var(--ease)}
+.svc-link:hover{background-size:100% 1.5px;color:var(--mint)}
+.svc-link::after{content:"";position:absolute;inset:0;z-index:1}
+.svc article{position:relative}
+.more .more-link{font-size:14.5px;padding:8px 14px;border-radius:999px;border:1px solid var(--mint);color:var(--mint);text-decoration:none;transition:background .25s,color .25s,transform .25s var(--ease)}
+.more .more-link:hover{transform:translateY(-2px)}
+.more .more-link:hover{background:var(--mint);color:var(--on-accent)}
 
 /* 3D-слои */
 .band > .wrap{position:relative;z-index:1}
@@ -431,22 +440,22 @@ footer .logo{color:var(--ivory);font-size:21px}
     <div class="svc" id="svc">
       <article class="rise"><span class="num">01</span>
         <div class="ic"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="4" y="7" width="32" height="24" rx="3"/><path d="M4 13h32M13 36h14M20 31v5"/></svg></div>
-        <h3>Сайты и лендинги</h3><p>Продающие одностраничники, сайты-визитки, многостраничные сайты компаний.</p>
+        <h3><a class="svc-link" href="/sozdanie-saytov/">Сайты и лендинги</a></h3><p>Продающие одностраничники, сайты-визитки, многостраничные сайты компаний.</p>
         <ul><li>Адаптив под телефон</li><li>Формы заявок и онлайн-запись</li><li>Быстрая загрузка, SEO-основа</li></ul>
       </article>
       <article class="rise" style="--d:.08s"><span class="num">02</span>
         <div class="ic"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 8h5l4 18h18l3-12H12"/><circle cx="16" cy="32" r="2.5"/><circle cx="29" cy="32" r="2.5"/></svg></div>
-        <h3>Магазины и каталоги</h3><p>Каталог товаров с фильтрами, корзина, заказ в мессенджер или с оплатой.</p>
+        <h3><a class="svc-link" href="/internet-magazin/">Магазины и каталоги</a></h3><p>Каталог товаров с фильтрами, корзина, заказ в мессенджер или с оплатой.</p>
         <ul><li>Подбор товара по параметрам</li><li>Заказ в WhatsApp / Telegram</li><li>Удобно обновлять цены</li></ul>
       </article>
       <article class="rise" style="--d:.16s"><span class="num">03</span>
         <div class="ic"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M35 6 4 18l10 4 4 11 6-7 8 6z"/><path d="m14 22 15-12"/></svg></div>
-        <h3>Telegram-боты</h3><p>Боты для записи, заказов, уведомлений, рассылок и подписок — с панелью для владельца.</p>
+        <h3><a class="svc-link" href="/telegram-boty/">Telegram-боты</a></h3><p>Боты для записи, заказов, уведомлений, рассылок и подписок — с панелью для владельца.</p>
         <ul><li>Запись и заявки</li><li>Платные подписки</li><li>Сигналы и аналитика по данным</li></ul>
       </article>
       <article class="rise"><span class="num">04</span>
         <div class="ic"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="20" cy="20" r="14"/><path d="M20 6 23 20 20 18 17 20Z" fill="currentColor"/></svg></div>
-        <h3>Логотип и фирменный стиль</h3><p>Название, логотип, цвета и шрифты — чтобы бизнес узнавали везде одинаково.</p>
+        <h3><a class="svc-link" href="/logotip-i-firmennyy-stil/">Логотип и фирменный стиль</a></h3><p>Название, логотип, цвета и шрифты — чтобы бизнес узнавали везде одинаково.</p>
         <ul><li>Несколько вариантов логотипа</li><li>Палитра и шрифты</li><li>Аватарки для соцсетей</li></ul>
       </article>
       <article class="rise" style="--d:.08s"><span class="num">05</span>
@@ -491,7 +500,7 @@ footer .logo{color:var(--ivory);font-size:21px}
       </article>
     </div>
     <div class="more rise">
-      <span class="more-t">и многое другое:</span>
+      <span class="more-t">и многое другое:</span><a class="more-link" href="/sayt-dlya-barbershopa-i-salona/">Сайт для барбершопа и салона →</a><a class="more-link" href="/sozdanie-saytov-erevan/">Сайты в Ереване →</a>
       <span>Онлайн-запись</span><span>Меню с QR</span><span>Квизы</span><span>Формы заявок</span><span>Заказ в WhatsApp</span><span>Аватарки и обложки</span><span>Баннеры</span><span>Подарочные сертификаты</span><span>Листовки</span><span>Презентации</span><span>Парсинг данных</span><span>Интеграции по API</span><span>Рассылки</span><span>Подключение домена</span><span>Хостинг</span><span>SEO-основа</span>
     </div>
   </div>
